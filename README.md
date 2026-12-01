@@ -14,6 +14,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0096-unique-binary-search-trees](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0198-house-robber](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0198-house-robber/) | Medium |
+| [0279-perfect-squares](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0279-perfect-squares/) | Medium |
 | [0322-coin-change](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0486-predict-the-winner](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0486-predict-the-winner/) | Medium |
@@ -52,6 +53,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0070-climbing-stairs](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0070-climbing-stairs/) | Easy |
 | [0096-unique-binary-search-trees](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0279-perfect-squares](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0279-perfect-squares/) | Medium |
 | [0486-predict-the-winner](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0509-fibonacci-number/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
@@ -432,6 +434,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0200-number-of-islands](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0210-course-schedule-ii/) | Medium |
+| [0279-perfect-squares](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0279-perfect-squares/) | Medium |
 | [0310-minimum-height-trees](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0310-minimum-height-trees/) | Medium |
 | [0322-coin-change](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0322-coin-change/) | Medium |
 | [0733-flood-fill](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0733-flood-fill/) | Easy |
@@ -765,6 +768,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Knapsack Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0279-perfect-squares](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0279-perfect-squares/) | Medium |
 | [0322-coin-change](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0494-target-sum](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0494-target-sum/) | Medium |
@@ -772,6 +776,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Complete Knapsack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0279-perfect-squares](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0279-perfect-squares/) | Medium |
 | [0322-coin-change](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0322-coin-change/) | Medium |
 | [0518-coin-change-ii](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0518-coin-change-ii/) | Medium |
 ## 0-1 Knapsack
