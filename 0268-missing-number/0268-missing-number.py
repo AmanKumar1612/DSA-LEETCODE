@@ -1,7 +1,6 @@
 class Solution:
     def missingNumber(self, nums: list[int]) -> int:
-        l=len(nums)
-        for i in range(l):
-            if i+1 not in nums:
-                return i+1
-        return 0 
+        total = sum(nums)
+        n = len(nums)
+        actual = (n*(n+1))//2
+        return actual-total
