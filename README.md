@@ -463,6 +463,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0279-perfect-squares](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0279-perfect-squares/) | Medium |
 | [0310-minimum-height-trees](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0310-minimum-height-trees/) | Medium |
 | [0322-coin-change](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0322-coin-change/) | Medium |
+| [0684-redundant-connection](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0684-redundant-connection/) | Medium |
 | [0733-flood-fill](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0733-flood-fill/) | Easy |
 | [0743-network-delay-time](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0785-is-graph-bipartite/) | Medium |
@@ -485,6 +486,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0130-surrounded-regions](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0200-number-of-islands/) | Medium |
+| [0684-redundant-connection](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0684-redundant-connection/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0886-possible-bipartition](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0886-possible-bipartition/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
@@ -515,6 +517,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0207-course-schedule](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0210-course-schedule-ii/) | Medium |
 | [0310-minimum-height-trees](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0310-minimum-height-trees/) | Medium |
+| [0684-redundant-connection](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0684-redundant-connection/) | Medium |
 | [0743-network-delay-time](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
@@ -557,6 +560,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0257-binary-tree-paths](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0257-binary-tree-paths/) | Easy |
 | [0310-minimum-height-trees](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0310-minimum-height-trees/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0684-redundant-connection](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0684-redundant-connection/) | Medium |
 | [0733-flood-fill](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0733-flood-fill/) | Easy |
 | [0743-network-delay-time](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0785-is-graph-bipartite/) | Medium |
