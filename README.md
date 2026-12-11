@@ -112,6 +112,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0073-set-matrix-zeroes](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0075-sort-colors](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0075-sort-colors/) | Medium |
+| [0079-word-search](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0079-word-search/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0130-surrounded-regions](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0130-surrounded-regions/) | Medium |
@@ -275,6 +276,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0022-generate-parentheses/) | Medium |
 | [0071-simplify-path](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0071-simplify-path/) | Medium |
+| [0079-word-search](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0079-word-search/) | Medium |
 | [0091-decode-ways](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0091-decode-ways/) | Medium |
 | [0127-word-ladder](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0127-word-ladder/) | Hard |
 | [0242-valid-anagram](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0242-valid-anagram/) | Easy |
@@ -387,6 +389,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0054-spiral-matrix](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0054-spiral-matrix/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0074-search-a-2d-matrix/) | Medium |
+| [0079-word-search](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0079-word-search/) | Medium |
 | [0130-surrounded-regions](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0200-number-of-islands/) | Medium |
 | [0733-flood-fill](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0733-flood-fill/) | Easy |
@@ -549,6 +552,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0079-word-search](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0079-word-search/) | Medium |
 | [0094-binary-tree-inorder-traversal](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0098-validate-binary-search-tree](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
@@ -692,6 +696,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0022-generate-parentheses/) | Medium |
+| [0079-word-search](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0079-word-search/) | Medium |
 | [0257-binary-tree-paths](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0257-binary-tree-paths/) | Easy |
 | [0494-target-sum](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0494-target-sum/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0797-all-paths-from-source-to-target/) | Medium |
