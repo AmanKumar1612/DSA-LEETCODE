@@ -3,7 +3,7 @@ class Solution:
         st=''
         rst=''
         for i in s:
-            if not i.isalnum():
+            if i not in 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890':
                 continue
             i=i.lower()
             st+=i
