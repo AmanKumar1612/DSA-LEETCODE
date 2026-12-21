@@ -123,6 +123,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0075-sort-colors](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0075-sort-colors/) | Medium |
 | [0078-subsets](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0079-word-search/) | Medium |
+| [0088-merge-sorted-array](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0088-merge-sorted-array/) | Easy |
 | [0090-subsets-ii](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0090-subsets-ii/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -350,6 +351,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0015-3sum/) | Medium |
 | [0049-group-anagrams](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0049-group-anagrams/) | Medium |
 | [0075-sort-colors](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0075-sort-colors/) | Medium |
+| [0088-merge-sorted-array](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0169-majority-element/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0217-contains-duplicate/) | Easy |
@@ -385,6 +387,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0042-trapping-rain-water](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0042-trapping-rain-water/) | Hard |
 | [0061-rotate-list](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0061-rotate-list/) | Medium |
 | [0075-sort-colors](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0075-sort-colors/) | Medium |
+| [0088-merge-sorted-array](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0141-linked-list-cycle/) | Easy |
 | [0189-rotate-array](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0189-rotate-array/) | Medium |
