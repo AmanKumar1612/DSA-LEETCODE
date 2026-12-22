@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0005-longest-palindromic-substring](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0022-generate-parentheses](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0022-generate-parentheses/) | Medium |
 | [0042-trapping-rain-water](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0042-trapping-rain-water/) | Hard |
+| [0045-jump-game-ii](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0045-jump-game-ii/) | Medium |
 | [0053-maximum-subarray](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0055-jump-game/) | Medium |
 | [0062-unique-paths](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0062-unique-paths/) | Medium |
@@ -114,6 +115,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0039-combination-sum](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0039-combination-sum/) | Medium |
 | [0041-first-missing-positive](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0041-first-missing-positive/) | Hard |
 | [0042-trapping-rain-water](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0042-trapping-rain-water/) | Hard |
+| [0045-jump-game-ii](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0045-jump-game-ii/) | Medium |
 | [0049-group-anagrams](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0049-group-anagrams/) | Medium |
 | [0053-maximum-subarray](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0054-spiral-matrix/) | Medium |
@@ -335,6 +337,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0011-container-with-most-water/) | Medium |
+| [0045-jump-game-ii](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0055-jump-game/) | Medium |
 | [0134-gas-station](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0134-gas-station/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
