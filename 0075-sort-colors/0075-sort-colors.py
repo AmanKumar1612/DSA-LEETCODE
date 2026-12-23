@@ -1,14 +1,22 @@
 class Solution:
-    def sortColors(self, nums: List[int]) -> None:
-        low, mid, high = 0, 0, len(nums) - 1
-        
-        while mid <= high:
-            if nums[mid] == 0:
-                nums[low], nums[mid] = nums[mid], nums[low]
-                low += 1
-                mid += 1
-            elif nums[mid] == 1:
-                mid += 1
-            else: 
-                nums[mid], nums[high] = nums[high], nums[mid]
-                high -= 1
+    def sortColors(self, nums: list[int]) -> None:
+        """
+        Do not return anything, modify nums in-place instead.
+        """
+        a=0
+        b=0
+        c=0
+        while nums:
+            x=nums.pop()
+            if x == 0:
+                a+=1
+            elif x == 1:
+                b+=1
+            else:
+                c+=1
+        for i in range(a):
+            nums.append(0)
+        for i in range(b):
+            nums.append(1)
+        for i in range(c):
+            nums.append(2)
