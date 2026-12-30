@@ -4,11 +4,19 @@
 #         self.val = val
 #         self.next = next
 class Solution:
-    def swapPairs(self, head: Optional[ListNode]) -> Optional[ListNode]:
+    def swapPairs(self, head: ListNode | None) -> ListNode | None:
         if not head or not head.next:
             return head
-        first_node=head
-        second_node=head.next
-        first_node.next=self.swapPairs(second_node.next)
-        second_node.next=first_node
-        return second_node
+        x=head
+        y=head.next
+        temp=x.next
+        x.next=x.next.next
+        temp.next=x
+        while x and x.next and x.next.next:
+            z=x
+            x=x.next
+            temp=x.next
+            x.next=x.next.next
+            temp.next=x
+            z.next=temp
+        return y
