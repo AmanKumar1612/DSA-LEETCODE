@@ -8,7 +8,6 @@ class Solution:
         arr=[]
         for i in range(l):
             if pattern[i] in d :
-                print(pattern[i],st[i])
                 if d[pattern[i]] != st[i]:
                     return False
             else:
