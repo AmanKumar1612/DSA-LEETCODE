@@ -307,6 +307,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0005-longest-palindromic-substring](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0020-valid-parentheses](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0022-generate-parentheses/) | Medium |
+| [0038-count-and-say](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0038-count-and-say/) | Medium |
 | [0049-group-anagrams](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0049-group-anagrams/) | Medium |
 | [0071-simplify-path](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0071-simplify-path/) | Medium |
 | [0079-word-search](https://github.com/AmanKumar1612/DSA-LEETCODE/tree/main/0079-word-search/) | Medium |
